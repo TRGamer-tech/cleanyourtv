@@ -24,7 +24,7 @@ import java.util.UUID;
  * approves it in a Jellyfin app, and the access token is kept in this app's private preferences.
  */
 final class JellyfinFeed implements Feed {
-    static final String PACKAGE = "org.jellyfin.androidtv";
+    static final String PACKAGE = "org.moonfin.androidtv";
     private static final int LIMIT = 4;
 
     private final Context context;

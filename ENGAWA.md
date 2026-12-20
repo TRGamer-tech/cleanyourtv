@@ -12,14 +12,14 @@ Select an app on the dock and its row appears to the right of its name. **Up** f
 
 | Row | What it shows | OK on a card |
 |---|---|---|
-| Jellyfin | What you are watching now, then what you watched last (movies, and one card per series) | Opens Jellyfin |
+| Jellyfin (beside Moonfin, `org.moonfin.androidtv`) | What you are watching now, then what you watched last (movies, and one card per series) | Opens Moonfin |
 | SmartTube | The newest upload of each YouTube subscription (the API has no watch history) | Plays that video in SmartTube |
 | Spotify | What you last played from (a playlist, album or artist, DJ included), Liked Songs always second, then your playlists | Opens Spotify and starts that list playing, Liked Songs included |
 | LocalSend and the grid | Nothing | Unchanged |
 
 Also: Google Sans Flex (SIL OFL 1.1, trimmed to the weight axis and Latin, 133 KB) instead of Outfit, with a heavier weight
 scale: the clock and app names at 700, the other text a step or two heavier than upstream. The dock apps and remote-button
-mappings in `config.xml` are the author's (Jellyfin, SmartTube, Spotify, LocalSend); change them there or with a theme.
+mappings in `config.xml` are the author's (Moonfin, SmartTube, Spotify, LocalSend); change them there or with a theme.
 
 ## Network and permissions
 

@@ -17,7 +17,7 @@
 
     <!-- Apps pinned to the dock row at the bottom, in this order. Missing apps are skipped. -->
     <string-array name="dock_apps">
-        <item>org.jellyfin.androidtv</item>
+        <item>org.moonfin.androidtv</item>
         <item>org.smarttube.stable</item>
         <item>com.spotify.tv.android</item>
         <item>org.localsend.localsend_app</item>
@@ -201,7 +201,7 @@
         <item>KEYCODE_TV_INPUT_COMPOSITE_1:org.smarttube.stable</item>
         <item>KEYCODE_TV_INPUT_COMPONENT_2:com.spotify.tv.android</item>
         <item>KEYCODE_BUTTON_11:org.localsend.localsend_app</item>
-        <item>KEYCODE_STEM_1:org.jellyfin.androidtv</item>
+        <item>KEYCODE_STEM_1:org.moonfin.androidtv</item>
     </string-array>
 
     <!-- Package of the stock launcher, for TVs whose firmware turns it back on after it was disabled. XGIMI's
